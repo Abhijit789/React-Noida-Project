@@ -1,0 +1,15 @@
+{
+  "contacts": [
+    {
+      "name": "digvijay",
+      "email": "ajay@123gmail.com",
+      "photo": "https://i.pravatar.cc/300?img=1",
+      "mobile": "9878987899",
+      "designation": "Sr software engg",
+      "company": "IBM",
+      "group": "Social Media",
+      "id": "BbGNaZVWwyo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
